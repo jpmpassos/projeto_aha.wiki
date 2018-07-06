@@ -6,7 +6,7 @@ Dicas de Código
   </style>
 
 
-public void sincronizarProdutoPreco(List<ProdutoPreco> paramProdutoPreco, Conta conta) {
+    public void sincronizarProdutoPreco(List<ProdutoPreco> paramProdutoPreco, Conta conta) {
         if (!paramProdutoPreco.isEmpty()) {
             PrecoCTR precoCTR = new PrecoCTR();
             List<Preco> precos = precoCTR.listarPrecoCodigointeno(conta.getContaid());
