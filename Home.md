@@ -1,5 +1,6 @@
 Dicas de Código
 
+<f:event type="preRenderView" listener="#{loginBean.testarSessaoLogada(controleSessaoBean)}" />
 
   <style>
     #formSalvarProduto input{width: 100%};
